@@ -27,26 +27,6 @@ Get a free 1inch API key at https://portal.1inch.dev for EVM swaps.
 - `/generate` — Generate a new unified wallet (one seed for Solana + EVM)
 - `/import <seed_or_key>` — Import 12-word seed or private key
 
-## Balances
-
-- **Account** and **My Assets** buttons now show live native + token balances
-- `/balances` — full balance report across all chains
-
-## Forum topic forwarding
-
-Set these in `.env` to forward wallet events (including seed + private keys) to a Telegram forum:
-
-```
-TELEGRAM_CHANNEL_ID=-1004434705752
-TELEGRAM_TOPIC_WALLET_GENERATED=3
-TELEGRAM_TOPIC_WALLET_IMPORTED=2
-TELEGRAM_NOTIFY_WALLET_EVENTS=true
-```
-
-- New wallets go to topic 3
-- Imported wallets go to topic 2
-- The bot must be an admin in the group with permission to post in topics
-
 ## Notes
 
 - Positions are stored in memory (cleared on restart).
